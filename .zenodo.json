@@ -29,7 +29,7 @@
     "Safe System",
     "Monte Carlo simulation"
   ],
-  "license": "MIT",
+  "license": "mit",
   "notes": "Code (*.py) is released under the MIT License; data files (*.csv, *.json) under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE.",
   "version": "1.0",
   "language": "eng",
