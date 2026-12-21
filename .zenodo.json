@@ -1,0 +1,37 @@
+{
+  "title": "Supplementary Material S1 - A Composite Road Safety Priority Index with Safe System Classes: A Monte Carlo Comparison with Crash-Based and Empirical Bayes Screening",
+  "upload_type": "software",
+  "description": "Supplementary material (code and data) of the paper \"A Composite Road Safety Priority Index with Safe System Classes: A Monte Carlo Comparison with Crash-Based and Empirical Bayes Screening\", submitted to the International Conference on Applied Innovations in IT (ICAIIT). Python implementation of the Road Safety Risk Priority Index evaluation: data-generating process with five risk-generating models, empirical Bayes screening with exposure-only and full-covariate safety performance functions, normalisation, Safe System classes, hit-rate metrics, sensitivity and stability checks, and the result files of Tables 2-4 (200 replications per scenario, seed 2026). See README.txt in the archive for the contents and how to run the scripts (Python 3, numpy, scipy, pandas, statsmodels).",
+  "creators": [
+    {
+      "name": "Shamsher, Shamshir",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Aliev, Abdusalom",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Alimov, Ilyos",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Akhmedov, Marufjon",
+      "affiliation": "Joongbu University"
+    }
+  ],
+  "keywords": [
+    "road safety",
+    "network screening",
+    "surrogate safety measures",
+    "time-to-collision",
+    "empirical Bayes",
+    "Safe System",
+    "Monte Carlo simulation"
+  ],
+  "license": "MIT",
+  "notes": "Code (*.py) is released under the MIT License; data files (*.csv, *.json) under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE.",
+  "version": "1.0",
+  "language": "eng",
+  "access_right": "open"
+}

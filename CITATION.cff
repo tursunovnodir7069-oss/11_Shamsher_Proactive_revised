@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper and this archived record."
+title: "Supplementary Material S1 - A Composite Road Safety Priority Index with Safe System Classes: A Monte Carlo Comparison with Crash-Based and Empirical Bayes Screening"
+type: software
+version: "1.0"
+license: MIT
+authors:
+  - family-names: "Shamsher"
+    given-names: "Shamshir"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Aliev"
+    given-names: "Abdusalom"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Alimov"
+    given-names: "Ilyos"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Akhmedov"
+    given-names: "Marufjon"
+    affiliation: "Joongbu University"
+keywords:
+  - "road safety"
+  - "network screening"
+  - "surrogate safety measures"
+  - "time-to-collision"
+  - "empirical Bayes"
+  - "Safe System"
+  - "Monte Carlo simulation"
