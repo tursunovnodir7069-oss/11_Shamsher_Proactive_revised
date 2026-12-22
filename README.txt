@@ -15,6 +15,14 @@ Contents and what each file reproduces
 200 replications per scenario, seed 2026.
 Run:  python3 p11_run_all.py ; python3 p11_run_t6.py   (each takes several minutes)
 
+Added in version 1.1.0 (round-4 revision)
+  p11_reimpl.py        independent re-implementation (RI) of Sects. 4.1-4.3 with the conflict-inclusive EB baseline EB+C
+                       (speeding share, conflict rate, severe-conflict share, TTC5, PET15): RI rows of Table 2 and last column
+                       of Table 3; 1,000 replications per scenario, seed 2026. "EB+C partial" omits SCR and PET15.
+  p11_results_reimpl.txt   its output.   Run:  python3 p11_reimpl.py   (about 6 minutes)
+Differences from p11_sim.py: severe conflicts by TTC or PET (p11_sim.py: TTC only); equal weights of pedestrian volume and
+crossing length in z_V; SD 0.4 of u in G3 (p11_sim.py: 0.25); fatal share limited to 1 (p11_sim.py: 0.5).
+
 Requirements: Python 3.10 or later and the packages in requirements.txt
 (tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.0, statsmodels 0.15).
 Section, table and equation numbers refer to the revised version of the paper.
